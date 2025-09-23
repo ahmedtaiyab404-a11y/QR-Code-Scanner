@@ -48,7 +48,7 @@ export default function ScanPage() {
 
       // Try to open URL if it's a valid URL
       if (result.startsWith("http://") || result.startsWith("https://")) {
-        window.open(result, "_blank");
+        window.open(result, "_blank", "noopener,noreferrer");
       }
     } catch (error) {
       toast({
