@@ -98,7 +98,7 @@ export default function HistoryPage() {
 
   const openLink = (content: string) => {
     if (content.startsWith("http://") || content.startsWith("https://")) {
-      window.open(content, "_blank");
+      window.open(content, "_blank", "noopener,noreferrer");
     } else {
       toast({
         title: "Not a URL",
